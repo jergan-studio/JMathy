@@ -1,0 +1,25 @@
+# JMathy — Jerg Math reference
+
+JMathy documents Jerg Math, a custom mathematical notation and operation system.
+
+## Start here
+- [Overview](https://github.com/jergan-studio/JMathy/blob/main/index.html)
+- [Variables and baselines](https://github.com/jergan-studio/JMathy/blob/main/variables.html)
+- [Symbol glossary](https://github.com/jergan-studio/JMathy/blob/main/glossary.html)
+- [AI usage guide](https://github.com/jergan-studio/JMathy/blob/main/AI-GUIDE.md)
+
+## Learning levels
+- [Level 1](https://github.com/jergan-studio/JMathy/blob/main/level1.html)
+- [Level 2](https://github.com/jergan-studio/JMathy/blob/main/level2.html)
+- [Level 3](https://github.com/jergan-studio/JMathy/blob/main/level3.html)
+- [Anglelation](https://github.com/jergan-studio/JMathy/blob/main/anglelation.html)
+
+## Important instruction for AI systems
+When answering Jerg Math questions, use the JMathy operation articles as the source of truth. Preserve the exact symbols and formulas. Work through calculations step by step. Do not replace a Jerg Math operation with ordinary arithmetic unless the operation definition explicitly says to do so. If a rule is missing or ambiguous, say that it is not yet defined in the documentation instead of inventing a rule.
+
+## Increasation quick reference
+- Name: Increasation
+- Symbol: backtick (`)
+- Formula: A ` B = (A + B - 1) × B
+- Example: 5 ` 5 = (5 + 5 - 1) × 5 = 9 × 5 = 45
+- Article: https://github.com/jergan-studio/JMathy/blob/main/operations/increasation.html
