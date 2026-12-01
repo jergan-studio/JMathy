@@ -47,3 +47,29 @@ aside.sidebar{position:sticky;top:86px;align-self:start;padding:0;background:#11
 .nav-children{padding:2px 0 3px 8px}
 .nav-children a{font-weight:550}
 @media(max-width:800px){.layout{grid-template-columns:1fr}.sidebar{position:static!important;min-height:0!important;border-right:0!important;border-bottom:1px solid #292929}.side-nav{padding:6px 0}.nav-children{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Documentation-style article navigation and page layout */
+.nav-section-label{padding:14px 12px 6px;color:#888;font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+.overview-panel{margin:26px 0;padding:20px 22px;background:#151515;border:1px solid #303030;border-radius:9px}
+.overview-panel h2{margin:0 0 10px;font-size:19px}
+.overview-panel ul{margin:0;padding-left:22px;color:#c8c8c8}
+.overview-panel li{padding:4px 0}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:32px 0 12px}
+.section-heading h2{margin:3px 0 0;font-size:21px}
+.page-count{font-size:12px;color:#999}
+.article-list{border-top:1px solid #303030}
+.article-link{display:flex;align-items:center;gap:15px;padding:15px 12px;border-bottom:1px solid #303030;color:#eee}
+.article-link:hover{background:#191919;text-decoration:none}
+.article-number{font:12px ui-monospace,monospace;color:#858585}
+.article-link strong{display:block;font-size:14px}
+.article-link small{display:block;color:#999;font-size:12px;margin-top:3px}
+.article-arrow{margin-left:auto;color:#888;font-size:22px}
+.breadcrumbs{display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:#888;font-size:12px;margin:0 0 25px}
+.breadcrumbs a{color:#aaa}
+.article-formula{margin:28px 0;padding:18px;background:#151515;border:1px solid #303030;border-radius:9px}
+.formula-label{font-size:10px;letter-spacing:1.3px;font-weight:800;color:#999;margin-bottom:9px}
+.article-formula .formula{border:0;background:#0c0c0c;border-radius:6px;font-size:18px;padding:16px;color:#f0f0f0}
+.article-section{margin:28px 0;max-width:760px}
+.article-section h2{font-size:20px;margin:0 0 10px}
+.article-section p,.article-section li{color:#c9c9c9}
+.article-footer-nav{border-top:1px solid #303030;margin-top:36px;padding-top:18px;font-size:13px}
