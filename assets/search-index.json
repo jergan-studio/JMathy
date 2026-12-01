@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Moneration",
+    "symbol": "~",
+    "formula": "A ~ B = A ÷ (A + B - 1)",
+    "level": "Level 1",
+    "path": "operations/moneration.html",
+    "keywords": "tilde division quotient"
+  },
+  {
+    "name": "Increasation",
+    "symbol": "`",
+    "formula": "A ` B = (A + B - 1) × B",
+    "level": "Level 1",
+    "path": "operations/increasation.html",
+    "keywords": "backtick increase add subtract multiply"
+  },
+  {
+    "name": "Interation",
+    "symbol": "₩",
+    "formula": "A ₩ B = A + B - n",
+    "level": "Level 1",
+    "path": "operations/interation.html",
+    "keywords": "baseline addition"
+  },
+  {
+    "name": "Yansation",
+    "symbol": "¥",
+    "formula": "A ¥ B = A - B + n",
+    "level": "Level 1",
+    "path": "operations/yansation.html",
+    "keywords": "subtract baseline"
+  },
+  {
+    "name": "Unanswered",
+    "symbol": "¿",
+    "formula": "¿X = X × Z",
+    "level": "Level 1",
+    "path": "operations/unanswered.html",
+    "keywords": "Z baseline multiplication"
+  },
+  {
+    "name": "Answered",
+    "symbol": "?",
+    "formula": "X? = X × n",
+    "level": "Level 1",
+    "path": "operations/answered.html",
+    "keywords": "n baseline multiplication"
+  },
+  {
+    "name": "Decomposition",
+    "symbol": "d(Y)",
+    "formula": "d(Y)",
+    "level": "Level 1",
+    "path": "operations/decomposition.html",
+    "keywords": "reverse operation find input"
+  },
+  {
+    "name": "Decomposable",
+    "symbol": "#³",
+    "formula": "X #³ Y",
+    "level": "Level 1",
+    "path": "operations/decomposable.html",
+    "keywords": "relationship notation"
+  },
+  {
+    "name": "Codiotion",
+    "symbol": "¡",
+    "formula": "A ¡ B = √(A + B)",
+    "level": "Level 2",
+    "path": "operations/codiotion.html",
+    "keywords": "square root sum radical"
+  },
+  {
+    "name": "Downgration",
+    "symbol": "v",
+    "formula": "A v B = A^-(B - 2)",
+    "level": "Level 2",
+    "path": "operations/downgration.html",
+    "keywords": "exponent superscript minus needs definition"
+  },
+  {
+    "name": "Sensation",
+    "symbol": "STS",
+    "formula": "STS(X) = (X^X × X) × 0.0001",
+    "level": "Level 2",
+    "path": "operations/sensation.html",
+    "keywords": "power exponent scaling"
+  },
+  {
+    "name": "Moslit",
+    "symbol": "%-",
+    "formula": "%- = (X ~ X) ~ X",
+    "level": "Level 2",
+    "path": "operations/moslit.html",
+    "keywords": "nested moneration"
+  },
+  {
+    "name": "Expation",
+    "symbol": "^v",
+    "formula": "A ^v B = ((A^B) v B)",
+    "level": "Level 3",
+    "path": "operations/expation.html",
+    "keywords": "exponentiation downgration"
+  },
+  {
+    "name": "Precedence Overrider",
+    "symbol": "w·",
+    "formula": "w·",
+    "level": "Level 3",
+    "path": "operations/precedence-overrider.html",
+    "keywords": "precedence order marker"
+  },
+  {
+    "name": "Anchor Coordinates",
+    "symbol": "¤",
+    "formula": "¤X = (X^X, 1)",
+    "level": "Level 3",
+    "path": "operations/anchor-coordinates.html",
+    "keywords": "coordinate pair ordered pair"
+  },
+  {
+    "name": "Double Fractional",
+    "symbol": "!!",
+    "formula": "X!! = X! + X!",
+    "level": "Level 3",
+    "path": "operations/double-fractional.html",
+    "keywords": "factorial-like notation sum"
+  },
+  {
+    "name": "FOURdashes",
+    "symbol": "«",
+    "formula": "X« = X × 4 × 4",
+    "level": "Level 3",
+    "path": "operations/fourdashes.html",
+    "keywords": "multiply four twice"
+  },
+  {
+    "name": "Hooked",
+    "symbol": "z~",
+    "formula": "A z~ B = A op (A × B)",
+    "level": "Level 3",
+    "path": "operations/hooked.html",
+    "keywords": "placeholder operator"
+  },
+  {
+    "name": "Datasetter",
+    "symbol": "#",
+    "formula": "#",
+    "level": "Level 3",
+    "path": "operations/datasetter.html",
+    "keywords": "hash dataset"
+  },
+  {
+    "name": "Pen",
+    "symbol": "₶",
+    "formula": "₶X = (X ¡ X) × X",
+    "level": "Level 3",
+    "path": "operations/pen.html",
+    "keywords": "codiotion multiplication"
+  },
+  {
+    "name": "Levation",
+    "symbol": "Ϟ",
+    "formula": "^xϞy = (x / y) + x",
+    "level": "Level 3",
+    "path": "operations/levation.html",
+    "keywords": "division addition"
+  },
+  {
+    "name": "Jerg Pi",
+    "symbol": "1575...",
+    "formula": "1575...",
+    "level": "Level 3",
+    "path": "operations/jerg-pi.html",
+    "keywords": "dynamic constant sequence"
+  },
+  {
+    "name": "Curvation",
+    "symbol": "< >",
+    "formula": "odd/even path behavior",
+    "level": "Anglelation",
+    "path": "operations/curvation.html",
+    "keywords": "curved linear wavy vertex angle"
+  },
+  {
+    "name": "Direct",
+    "symbol": "|",
+    "formula": "A|B = sin(A°) + cos(B°)",
+    "level": "Anglelation",
+    "path": "operations/direct.html",
+    "keywords": "sine cosine addition trigonometry"
+  },
+  {
+    "name": "Paranormal",
+    "symbol": "/",
+    "formula": "A/B = cos(A°) ÷ cos(B°)",
+    "level": "Anglelation",
+    "path": "operations/paranormal.html",
+    "keywords": "cosine ratio trigonometry"
+  },
+  {
+    "name": "Negative",
+    "symbol": "\\",
+    "formula": "A\\B = sin(A°) - cos(B°)",
+    "level": "Anglelation",
+    "path": "operations/negative.html",
+    "keywords": "sine cosine subtraction trigonometry"
+  },
+  {
+    "name": "Unit Border",
+    "symbol": "",
+    "formula": "Definition not yet supplied",
+    "level": "Anglelation",
+    "path": "operations/unit-border.html",
+    "keywords": "boundary unit missing definition"
+  }
+]
