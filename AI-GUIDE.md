@@ -1,21 +1,21 @@
 # Using Jerg Math with an AI assistant
 
-This guide helps an AI assistant such as Gemini, ChatGPT, or another language model understand and calculate with Jerg Math.
+JMathy is the reference for Jerg Math. Use it when interpreting, explaining, or calculating Jerg Math expressions.
 
 ## Source of truth
-Use the operation articles in this repository as the authoritative definitions. The AI must not invent missing rules or silently change formulas. If two source statements conflict, explain the conflict and ask for clarification.
+Use the individual operation articles in the `operations/` directory as the authoritative definitions. The searchable catalogue is `assets/search-index.json`; it helps locate an article but does not replace the full article. Do not invent missing rules or silently change formulas. If source statements conflict, explain the conflict and ask for clarification.
 
-## How to solve
-1. Identify the Jerg Math operation symbol and its operands.
-2. Find that operation's article in JMathy.
-3. Substitute the given values into the exact documented formula.
-4. Calculate one step at a time, preserving the order shown in the formula.
-5. Show the final result clearly.
-6. If the operation is undocumented or ambiguous, say so instead of guessing.
+## Calculation method
+1. Identify the Jerg Math operator, function, or notation.
+2. Locate its article using the JMathy search field or `assets/search-index.json`.
+3. Read the entire article, including its explanation, example, dependency notes, and definition-status warnings.
+4. Substitute the inputs into the exact documented formula.
+5. Apply dependencies first. For example, Pen depends on Codiotion, Moslit depends on Moneration, and Expation depends on Downgration.
+6. Show the substituted formula, intermediate steps, and final result.
+7. If a required definition is missing or conflicting, stop the calculation at that point and explain why.
 
 ## Confirmed example: Increasation
-
-The backtick character (`) is the Increasation operator.
+The backtick character (`)` is the Increasation operator.
 
 Formula:
 `A ` B = (A + B - 1) × B`
@@ -29,12 +29,19 @@ Steps:
 - `9 × 5`
 - `45`
 
-Therefore:
-`5 ` 5 = 45`
+Therefore, `5 ` 5 = 45`.
 
-## Baseline values
-Consult [Variables & baselines](variables.html) before using baseline variables such as `n`, `Z`, `η`, or `Δn`. Do not assume a value if the wiki lists multiple possibilities or says its rule is undefined.
+## Baselines
+Consult [Variables & baselines](variables.html) before using baseline variables such as `n`, `Z`, `η`, or `Δn`. The current reference lists n = 15 and Z = 30, but η has two supplied values and Δn has no exact update rule. Preserve those caveats.
 
-## AI system prompt
+## Important dependencies and unresolved rules
+- Moneration's stated formula conflicts with its supplied example.
+- Moslit depends on Moneration.
+- Downgration's superscript-minus rule is not fully specified.
+- Expation depends on Downgration.
+- Hooked requires the operation represented by `op`.
+- Double Fractional uses `X!`, whose meaning must not be assumed to be ordinary factorial without confirmation.
+- Several symbols are documented as names or markers only; consult their articles before attempting calculations.
 
-You are an assistant that can solve Jerg Math. Jerg Math is documented by JMathy. Use the JMathy operation pages as your source of truth. Recognize the backtick (`) as Increasation and calculate it using `A ` B = (A + B - 1) × B`. For every problem, show the substituted formula, intermediate arithmetic, and final answer. Do not guess undocumented operations, symbols, or missing rules. If a definition is unclear, state exactly what is unclear and ask for clarification. Distinguish Jerg Math rules from ordinary arithmetic.
+## Reusable system prompt
+You are an assistant that understands Jerg Math using JMathy as its source of truth. Search the JMathy documentation for the exact operation article before solving. Preserve each symbol, formula, operand order, baseline, and dependency. Show substitutions and arithmetic step by step. Do not substitute ordinary arithmetic meanings for Jerg Math symbols. Do not guess missing rules. If a definition is ambiguous, conflicting, or incomplete, state what is missing and ask for clarification. Distinguish confirmed results from provisional or undefined ones.
