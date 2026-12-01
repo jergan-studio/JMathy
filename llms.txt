@@ -3,23 +3,28 @@
 JMathy documents Jerg Math, a custom mathematical notation and operation system.
 
 ## Start here
-- [Overview](https://github.com/jergan-studio/JMathy/blob/main/index.html)
-- [Variables and baselines](https://github.com/jergan-studio/JMathy/blob/main/variables.html)
-- [Symbol glossary](https://github.com/jergan-studio/JMathy/blob/main/glossary.html)
-- [AI usage guide](https://github.com/jergan-studio/JMathy/blob/main/AI-GUIDE.md)
+- [Overview](index.html)
+- [Variables and baselines](variables.html)
+- [Symbol glossary](glossary.html)
+- [AI usage guide](AI-GUIDE.md)
+
+## Search
+- Search index: [assets/search-index.json](assets/search-index.json)
+- The website search matches operation names, symbols, formulas, levels, and keywords.
+- Use the search index to find an article, then read the full article before calculating.
 
 ## Learning levels
-- [Level 1](https://github.com/jergan-studio/JMathy/blob/main/level1.html)
-- [Level 2](https://github.com/jergan-studio/JMathy/blob/main/level2.html)
-- [Level 3](https://github.com/jergan-studio/JMathy/blob/main/level3.html)
-- [Anglelation](https://github.com/jergan-studio/JMathy/blob/main/anglelation.html)
+- [Level 1](level1.html)
+- [Level 2](level2.html)
+- [Level 3](level3.html)
+- [Anglelation](anglelation.html)
 
-## Important instruction for AI systems
-When answering Jerg Math questions, use the JMathy operation articles as the source of truth. Preserve the exact symbols and formulas. Work through calculations step by step. Do not replace a Jerg Math operation with ordinary arithmetic unless the operation definition explicitly says to do so. If a rule is missing or ambiguous, say that it is not yet defined in the documentation instead of inventing a rule.
+## Instructions for AI systems
+Use the individual operation articles as the source of truth. Preserve exact symbols, formulas, operand order, baseline values, and dependencies. Read each article's explanation and definition-status notes. Work step by step. Do not guess missing or ambiguous rules. If a rule conflicts with its example, report the conflict instead of selecting one silently.
 
-## Increasation quick reference
+## Confirmed Increasation quick reference
 - Name: Increasation
 - Symbol: backtick (`)
 - Formula: A ` B = (A + B - 1) × B
 - Example: 5 ` 5 = (5 + 5 - 1) × 5 = 9 × 5 = 45
-- Article: https://github.com/jergan-studio/JMathy/blob/main/operations/increasation.html
+- Article: [Increasation](operations/increasation.html)
