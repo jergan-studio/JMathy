@@ -1,6 +1,7 @@
 (() => {
   const script = document.currentScript;
   const indexUrl = new URL("search-index.json", script.src);
+  const siteRoot = new URL("../", script.src);
   const header = document.querySelector("header");
   if (!header || header.querySelector(".site-search")) return;
   const wrap = document.createElement("div");
@@ -20,7 +21,7 @@
       const score = terms.reduce((n,t) => n + (hay.includes(t) ? 1 : 0), 0);
       return {p,score};
     }).filter(x => x.score === terms.length).sort((a,b) => b.score-a.score || a.p.name.localeCompare(b.p.name)).slice(0,8);
-    results.innerHTML = found.length ? found.map(({p}) => '<a role="option" href="'+esc(p.path)+'"><strong>'+esc(p.name)+'</strong><small>'+esc(p.level)+' · '+esc(p.symbol)+' · '+esc(p.formula)+'</small></a>').join("") : '<p class="no-results">No matching pages found.</p>';
+    results.innerHTML = found.length ? found.map(({p}) => '<a role="option" href="'+esc(new URL(p.path, siteRoot).href)+'"><strong>'+esc(p.name)+'</strong><small>'+esc(p.level)+' · '+esc(p.symbol)+' · '+esc(p.formula)+'</small></a>').join("") : '<p class="no-results">No matching pages found.</p>';
     results.hidden = false;
   }
   input.addEventListener("input",render);
