@@ -1,6 +1,10 @@
 # JMathy — Jerg Math Wiki
 
-JMathy is a multi-page reference wiki for Jerg Math. It documents operations, symbols, baselines, formulas, and examples. It is documentation, not a calculator.
+JMathy is a multi-page reference wiki for Jerg Math. It documents operations, symbols, baselines, formulas, and worked examples. It also includes AI-readable documentation so assistants such as Gemini and ChatGPT can reference Jerg Math rules.
+
+## AI support
+- [AI usage guide](AI-GUIDE.md) — instructions, worked examples, and a reusable system prompt for AI assistants.
+- [llms.txt](llms.txt) — AI-readable entry point to the JMathy documentation.
 
 ## Pages
 - [Home](index.html)
