@@ -10,7 +10,7 @@
   header.appendChild(wrap);
   const input = wrap.querySelector("input"), results = wrap.querySelector(".search-results");
   let pages = [];
-  fetch(indexUrl).then(r => r.json()).then(data => pages = data).catch(() => {});
+  fetch(indexUrl).then(r => r.json()).then(data => { pages = data; if (input.value.trim()) render(); }).catch(() => {});
   const esc = s => String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   function render() {
     const q = input.value.trim().toLowerCase();
